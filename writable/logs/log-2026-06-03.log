@@ -1,0 +1,13 @@
+CRITICAL - 2026-06-03 12:05:10 --> Error: Undefined constant "endshadow"
+[Method: GET, Route: profil]
+in APPPATH\Views\profil.php on line 92.
+ 1 SYSTEMPATH\View\View.php(240): include()
+ 2 SYSTEMPATH\View\View.php(243): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 3 SYSTEMPATH\Common.php(1254): CodeIgniter\View\View->render('profil', [], true)
+ 4 APPPATH\Controllers\Home.php(33): view('profil', [...])
+ 5 SYSTEMPATH\CodeIgniter.php(974): App\Controllers\Home->profil()
+ 6 SYSTEMPATH\CodeIgniter.php(520): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 7 SYSTEMPATH\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
